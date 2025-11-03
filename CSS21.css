@@ -1,0 +1,28 @@
+div{
+height: 100px;
+width: 100px;
+border: 5px solid;
+position: absolute;
+top: 100px;
+left: 100px;
+background-color: aqua;
+/* animation-timing-function: ease-in; */
+/* animation-name: colorAnimate;
+animation-duration: 1s;
+animation-delay: 0s;
+animation-iteration-count: infinite;
+animation-direction: reverse; */
+animation: colorAnimate 2s ease-in 1s infinite normal ;
+}
+
+@keyframes colorAnimate{
+/* from {background-color: rgb(57, 9, 250);}
+to {background-color: rgb(68, 255, 0);} */
+0%{left: 0px;
+background-color: rgb(255, 17, 0);}
+50%{
+background-color: aquamarine;}
+100%{left: 200px;
+background-color: burlywood;
+color: aliceblue;}
+}

@@ -1,0 +1,11 @@
+div{
+height: 100px;
+width: 100px;
+background-color: aqua;
+border: 5px solid red;
+border-radius: 5px;
+margin: 10px;
+padding: 50px;
+display: inline-block;
+
+}

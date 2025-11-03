@@ -1,0 +1,20 @@
+p{
+text-align: left;
+font-family: arial;
+}
+a{
+text-decoration: none;}
+#h1{
+font-weight: normal;
+}
+#h2{
+font-weight: bold;
+}
+#h3{
+font-size: 25px;
+font-weight: lightest;}
+#one{
+line-height: 50px;
+font-size: 25px;
+text-transform: capitalize;
+}

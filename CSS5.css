@@ -1,0 +1,9 @@
+div{
+background-color: aqua;
+width: 100px;
+height: 100px;
+/* border-width: 5px;
+  border-color: blue;
+border-style: solid;  */
+text-align: center;
+border: 5px solid red ;}

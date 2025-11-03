@@ -1,0 +1,32 @@
+#big{
+height: 600px;
+width: 200px;
+background-color:rgb(165, 180, 233);
+border:5px solid  blue;}
+#one{
+height: 30px;
+width: 5px;
+padding: 50px;
+border-radius: 50%;
+border: 5px solid red;
+background-color: rgb(255, 72, 0);
+margin: 50px;
+}
+#two{
+height: 30px;
+width: 5px;
+padding: 50px;
+border-radius: 50%;
+border: 5px solid rgb(128, 255, 0);
+background-color: rgb(0, 255, 145);
+margin: 50px;
+}
+#three{
+height: 30px;
+width: 5px;
+padding: 50px;
+border-radius: 50%;
+border: 5px solid red;
+background-color: rgb(255, 0, 144);
+margin: 50px;
+}

@@ -1,0 +1,17 @@
+*{
+font-family:'Times New Roman', Times, serif ;}
+
+
+h1{
+background-color: aqua;
+text-align: center;
+text-transform: capitalize;
+}
+#outer{
+background-color: aquamarine;
+font-size: 25px;
+}
+#inner{
+background-color: blanchedalmond;
+
+font-size: 15px;}

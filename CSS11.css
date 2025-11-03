@@ -1,0 +1,27 @@
+
+#navbar{
+background-color: black;
+color:white
+
+}
+a{
+color: aliceblue;
+margin-right: 20px;
+text-decoration: none;}
+#logo{
+color: orange;}
+button{
+background-color: rgb(209, 169, 9);}
+.contentbox{
+height: 100px;
+width: 100px;
+border: 2px solid red;
+display: inline-block;
+}
+footer{
+background-color: black;
+color: white;
+text-align: center;}
+#content{
+height: 540px;
+}

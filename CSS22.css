@@ -1,0 +1,18 @@
+div{
+height: 100px;
+width: 100px;
+background-color: rgb(130, 243, 235);
+border: 9px solid blue;
+border-left: 9px solid;
+border-radius: 50%;
+animation: spin 3s ease-in-out 0s infinite normal;
+}
+@keyframes spin{
+from{
+transform: rotate(0deg);
+} 
+to{
+transform: rotate(360deg);
+}
+}
+    
